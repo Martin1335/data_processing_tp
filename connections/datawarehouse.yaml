@@ -1,0 +1,7 @@
+datawarehouse:
+  conn_type: postgres
+  host: datawarehouse
+  port: 5432
+  schema: dwh
+  login: postgres
+  password: password
